@@ -1,0 +1,1 @@
+print("Staged only file changes")
